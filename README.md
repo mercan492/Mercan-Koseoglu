@@ -1,7 +1,6 @@
 
 ![MasterHead](https://media.licdn.com/dms/image/v2/D4E16AQHO69wDxLrRyQ/profile-displaybackgroundimage-shrink_350_1400/B4EZgYHm_yHEAY-/0/1752751306388?e=1775692800&v=beta&t=d4mfZO4m7wD5f5KRFCLDo8FnlQCkN3aqlk1N4owa3Bk)
 
-
 <h1 align="center">Merhaba, Ben Mercan Köseoğlu</h1>
 <p align="left"> <img src="https://komarev.com/ghpvc/? kullanıcı adı=mercan492&label=Profile%20views&color=0e75b6&style=flat" alt="mercan492"!>
 
